@@ -18,24 +18,18 @@ of intertactive and non-interactive jobs on the cluster.
 
 #### Network
 
-The master and all compute nodes are directly attached to a [FDR
-Infiniband Fabric](https://en.wikipedia.org/wiki/InfiniBand).  The
+The master and all compute nodes are directly attached to a [FDR Infiniband Fabric](https://en.wikipedia.org/wiki/InfiniBand).  The
 fabric support transport speeds of about 54 Gbit/s and 0.7 microseconds
-of latency.  The Infiniband fabric is configured to support
-[IPoIB](https://pkg-ofed.alioth.debian.org/howto/infiniband-howto-5.html),
-which allows us to use standard TCP/IP programs and code on the
-Infiniband network.   This makes writing code to run ont he fabric very
+of latency.  The Infiniband fabric is configured to support [IPoIB](https://pkg-ofed.alioth.debian.org/howto/infiniband-howto-5.html),
+which allows us to use standard TCP/IP programs and code on the Infiniband network.   This makes writing code to run on the fabric very
 easy, with minimal overhead in the protocol.
 
-The storage node and the infiniband switch both support [EDR
-Infiniband](https://en.wikipedia.org/wiki/InfiniBand), which has speeds
+The storage node and the infiniband switch both support [EDR Infiniband](https://en.wikipedia.org/wiki/InfiniBand), which has speeds
 of 96 Gbit/s and a latency of 0.5 microseconds.
 
-A separate 1 Gbit/s Ethernet network is used for general maintenance
-only.
+A separate 1 Gbit/s Ethernet network is used for general maintenance only.
 
-The master node and storage node are both directly connected to the
-Colgate campus network via standard ethernet.
+The master node and storage node are both directly connected to the Colgate campus network via standard ethernet.
 
 #### Master Node
 
