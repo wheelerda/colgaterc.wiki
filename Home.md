@@ -80,11 +80,11 @@ the [ZFS](https://en.wikipedia.org/wiki/ZFS) file system.
 
 Files stored on the Turing cluster can be accessed via ssh, sftp and scp.  User home directories on Turing can also be connected to via samba from a Mac, PC or Linux workstation.
 
-|                  |                                   |  |
-| ---------------- | --------------------------------- |  |
-| sftp/scp         | turing-storage.colgate.edu        |  |
-| samba (from PC)  | \\\\turing-storage.colgate.edu\\  |  |
-| samba (from Mac) | smb://turing-storage.colgate.edu/ |  |
+|                  |                                   | 
+| ---------------- | --------------------------------- | 
+| sftp/scp         | turing-storage.colgate.edu        | 
+| samba (from PC)  | \\\\turing-storage.colgate.edu\\  | 
+| samba (from Mac) | smb://turing-storage.colgate.edu/ | 
 
 Please see [Network Drives on Turing Cluster](Network%20Drives%20on%20Turing%20Cluster) for more information about using samba.
 
