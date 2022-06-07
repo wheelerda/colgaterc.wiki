@@ -42,7 +42,7 @@ Colgate campus network via standard ethernet.
 |                    |                     |                                                                                            |                      |             |             |            |          |    |
 | ------------------ | ------------------- | ------------------------------------------------------------------------------------------ | -------------------- | ----------- | ----------- | ---------- | -------- | -- |
 | Hostname           | Description         | Processor                                                                                  | Processor Generation | Total Cores | Speed (GHz) | Cache (MB) | Ram (GB) |    |
-| Turing.colgate.edu | Dell PowerEdge R530 | [https://ark.intel.com/products/92986/Intel-Xeon-Processor-E5-2620-v4-20M-Cache-2\_10-GHz | Xeon E5-2620v4]     | Broadwell   | 8           | 2.1        | 20       | 64 |
+| Turing.colgate.edu | Dell PowerEdge R530 | [Xeon E5-2620v4](https://ark.intel.com/products/92986/Intel-Xeon-Processor-E5-2620-v4-20M-Cache-2\_10-GHz)     | Broadwell   | 8           | 2.1        | 20       | 64 |
 
  
 
