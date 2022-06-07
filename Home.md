@@ -46,7 +46,7 @@ The master node and storage node are both directly connected to the Colgate camp
 | -------- | ------------------- | ----------------------------------------------------------------------------------------------- | -------------------- | ----------- | ----------- | ---------- | -------- | --- |
 | Hostname | Description         | Processor                                                                                       | Processor Generation | Total Cores | Speed (GHz) | Cache (MB) | Ram (GB) |     |
 | n01      | Dell PowerEdge R430 | Dual [Xeon E5-2683 v4](https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz)     | Broadwell   | 32          | 2.1        | 40       | 128 |
-| n02      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
+| n02      | Dell PowerEdge R430 | Dual [Xeon E5-2683 v4](https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz)   | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n03      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n04      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n05      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
@@ -83,18 +83,12 @@ The master node and storage node are both directly connected to the Colgate camp
 | Hostname                   | Mount | Free Space (TB) |
 | turing-storage.colgate.edu | /home | 15              |
 
-Storage is housed on a Dell PowerEdge R730.  The CPU is a [Xeon E5-2623
-v3](http://ark.intel.com/products/83354/Intel-Xeon-Processor-E5-2623-v3-10M-Cache-3_00-GHz) (3.0
-GHz) with 128GB of RAM.  The storage array is composed of sixteen 1.2 TB
-(10,000 RPM) SAS hard drives in a ZFS Raid-Z2 configuration.  This is
-similar to a RAID-6 configuration, but with the additional features of
+Storage is housed on a Dell PowerEdge R730.  The CPU is a [Xeon E5-2623 v3](http://ark.intel.com/products/83354/Intel-Xeon-Processor-E5-2623-v3-10M-Cache-3_00-GHz) (3.0GHz) with 128GB of RAM.  The storage array is composed of sixteen 1.2 TB (10,000 RPM) SAS hard drives in a ZFS Raid-Z2 configuration.  This is similar to a RAID-6 configuration, but with the additional features of
 the [ZFS](https://en.wikipedia.org/wiki/ZFS) file system.
 
 #### Access
 
-Files stored on the Turing cluster can be accessed via ssh, sftp and
-scp.  User home directories on Turing can also be connected to via samba
-from a Mac, PC or Linux workstation.
+Files stored on the Turing cluster can be accessed via ssh, sftp and scp.  User home directories on Turing can also be connected to via samba from a Mac, PC or Linux workstation.
 
 |                  |                                   |  |
 | ---------------- | --------------------------------- |  |
@@ -102,20 +96,14 @@ from a Mac, PC or Linux workstation.
 | samba (from PC)  | \\\\turing-storage.colgate.edu\\  |  |
 | samba (from Mac) | smb://turing-storage.colgate.edu/ |  |
 
-Please see [Network Drives on Turing
-Cluster](Network%20Drives%20on%20Turing%20Cluster) for more information
-about using samba.
+Please see [Network Drives on Turing Cluster](Network%20Drives%20on%20Turing%20Cluster) for more information about using samba.
 
  
 #### Backups
 
-The /home partition on storage.cluster is snapshotted daily at
-midnight.  These snapshots exist for 2 weeks.
+The /home partition on storage.cluster is snapshotted daily at midnight.  These snapshots exist for 2 weeks.
 
-The /shared partition on storage.cluster is snapshotted weekly, on
-Sunday at midnight.
+The /shared partition on storage.cluster is snapshotted weekly, on Sunday at midnight.
 
-These snapshots are visible via /home/.zfs/snapshot/GMT-(date)/.  Simple
-command line unix tools can be used to copy files to recover them to a
-writable location.
+These snapshots are visible via /home/.zfs/snapshot/GMT-(date)/.  Simple command line unix tools can be used to copy files to recover them to a writable location.
 
