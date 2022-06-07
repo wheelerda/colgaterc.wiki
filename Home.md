@@ -51,7 +51,7 @@ Colgate campus network via standard ethernet.
 |          |                     |                                                                                                 |                      |             |             |            |          |     |
 | -------- | ------------------- | ----------------------------------------------------------------------------------------------- | -------------------- | ----------- | ----------- | ---------- | -------- | --- |
 | Hostname | Description         | Processor                                                                                       | Processor Generation | Total Cores | Speed (GHz) | Cache (MB) | Ram (GB) |     |
-| n01      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
+| n01      | Dell PowerEdge R430 | Dual (https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz) [Xeon E5-2683 v4]    | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n02      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n03      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
 | n04      | Dell PowerEdge R430 | Dual \[https://ark.intel.com/products/91766/Intel-Xeon-Processor-E5-2683-v4-40M-Cache-2\_10-GHz | Xeon E5-2683 v4\]    | Broadwell   | 32          | 2.1        | 40       | 128 |
